@@ -9,8 +9,8 @@ workflows:
       - name: 下载源码并安装 XcodeGen
         script: |
           set -e
-          curl -fsSL https://codeload.github.com/menchaoyue520-netizen/tvbox-ios/zip/refs/heads/main -o src.zip
-          unzip -q src.zip
+          curl -fsSL https://codeload.github.com/menchaoyue520-netizen/tvbox-ios/tar.gz/refs/heads/main -o src.tar.gz
+          tar -xzf src.tar.gz
           cd tvbox-ios-main
           export HOMEBREW_NO_AUTO_UPDATE=1
           brew install xcodegen
